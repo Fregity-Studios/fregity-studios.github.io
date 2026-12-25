@@ -15,38 +15,55 @@
             <p>This experience is designed for desktop or laptop screens.</p>
             <p>For the best gameplay and visuals, please open this site on a computer.</p>
             <p>Thanks for checking it out!</p>
+            <p class="disclosure">If you press "Ignore", you will be limited to only John's Love Clicker (the wedding clicker) and The Benny Button. Other games are hidden on this screen size, and things may not look or work right.</p>
+            <button type="button" id="ignore-button" class="ignore-button">Ignore</button>
         </div>
     </div>
     <div class="container">
         <h1>Welcome to the Portal</h1>
         <p class="subtitle"></p>
-    <div class="game-links">
-        <a href="Projects/Anthony Clicker/anthonyClicker.html" class="card">
-            <h2>Anthony Clicker</h2>
-            <p>v0.10.1</p>
-        </a>
-        <a href="Projects/\John's Love Story Clicker/weddingClicker.html" class="card">
-            <h2>John's Love Clicker</h2>
-            <p>will not update</p>
-        </a>
-        <a href="Projects/Anthony Memorial/anthony.html" class="card">
-            <h2>Anthony Memorial</h2>
-            <p></p>
-        </a>
-        <a href="Projects/Anthony Slots/anthonySlots.html" class="card">
-            <h2>Anthony Slots</h2>
-            <p>(Work in progress)</p>
-        </a>
-        <a href="Projects/Benny Button/bennyButton.html" class="card">
-            <h2>The Benny Button</h2>
-            <p>(Work in progress)</p>
-        </a>
-    </div>
-    <div>
+        <p class="limited-notice">Limited mode: only John's Love Clicker and The Benny Button are available. Open this site on a computer to see everything.</p>
+        <div class="game-links">
+            <a href="Projects/Anthony Clicker/anthonyClicker.html" class="card">
+                <h2>Anthony Clicker</h2>
+                <p>v0.10.1</p>
+            </a>
+            <a href="Projects/John's Love Story Clicker/weddingClicker.html" class="card mobile-ok">
+                <h2>John's Love Clicker</h2>
+                <p>will not update</p>
+            </a>
+            <a href="Projects/Anthony Memorial/anthony.html" class="card">
+                <h2>Anthony Memorial</h2>
+                <p></p>
+            </a>
+            <a href="Projects/Anthony Slots/anthonySlots.html" class="card">
+                <h2>Anthony Slots</h2>
+                <p>(Work in progress)</p>
+            </a>
+            <a href="Projects/Benny Button/bennyButton.html" class="card mobile-ok">
+                <h2>The Benny Button</h2>
+                <p>(Work in progress)</p>
+            </a>
+        </div>
         <footer>
             © 2026 Nickolas Schoenthal. All rights reserved.
         </footer>
     </div>
-  </div>
+
+    <script>
+        // Remember the choice until the tab is closed, so "Back" doesn't show the block again
+        try {
+            if (sessionStorage.getItem("ignoredWarning") === "yes") {
+                document.body.classList.add("limited");
+            }
+        } catch (e) {}
+
+        document.getElementById("ignore-button").addEventListener("click", function () {
+            document.body.classList.add("limited");
+            try {
+                sessionStorage.setItem("ignoredWarning", "yes");
+            } catch (e) {}
+        });
+    </script>
 </body>
 </html>
