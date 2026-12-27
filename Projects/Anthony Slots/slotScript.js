@@ -160,7 +160,7 @@ else if (maxCount === 3) {
   createConfetti(100);
 } 
 else if (maxCount === 2) {
-  const pairMultiplier = 2;
+  const pairMultiplier = 3;
   updateCoins(bet * pairMultiplier);
   result.textContent = `🎉 Small Win! +${formatNumber(bet * pairMultiplier)} coins`;
   winSound.play();
@@ -423,8 +423,8 @@ freeCoinBtn.addEventListener('click', async () => {
   result.textContent = "📺 Watching ad...";
   freeCoinBtn.disabled = true;
   await new Promise(resolve => setTimeout(resolve, 2000));
-  updateCoins(1);
-  result.textContent = "You got 1 free coin";
+  updateCoins(10);
+  result.textContent = "You got 10 free coins";
   freeCoinBtn.disabled = false;
   checkCoinStatus();
 });
