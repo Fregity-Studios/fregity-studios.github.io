@@ -8,7 +8,7 @@ const ITEMS = [
   ['🥀 Dead Flowers', 5, 30],
   ['🎂 Tom Pearl Cake', 40, 300],
   ['🎧 DJ Peter', 150, 2500],
-  ['🤵 Monster and Chocolate Milk', 500, 18000],
+  ['🍺 Monster and Chocolate Milk', 500, 18000],
   ['🏰 Bouncy Castle Chapel', 3000, 120000]
 ];
 
