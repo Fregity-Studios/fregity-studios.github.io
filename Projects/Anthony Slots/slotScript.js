@@ -119,18 +119,19 @@ async function spin() {
 
   if (slotValues.length === 4) {
     // 4-of-a-kind — always flat 500× regardless of symbol
-    const multiplier = 500;
+    const multiplier = 1000;
     updateCoins(bet * multiplier);
-    result.textContent = `🔥 500× MEGA JACKPOT! +${formatNumber(bet * multiplier)} coins`;
+    result.textContent = `🔥 1,000× MEGA JACKPOT! +${formatNumber(bet * multiplier)} coins`;
     createConfetti(300);
     winSound.play();
+    createConfetti(150);
   } else {
     // All 3 same on 3 reels — special multipliers apply
     let symbol = slotValues[0];
-    let multiplier = 15;
-    if (symbol === '🍆') multiplier = 18;
-    else if (symbol === '💎') multiplier = 22;
-    else if (symbol === '7️') multiplier = 75;
+    let multiplier = 30;
+    if (symbol === '🍆') multiplier = 40;
+    else if (symbol === '💎') multiplier = 50;
+    else if (symbol === '7️') multiplier = 77;
 
     updateCoins(bet * multiplier);
     result.textContent = `💰 JACKPOT! +${formatNumber(bet * multiplier)} coins`;
@@ -148,10 +149,10 @@ else if (maxCount === 3) {
     }
   }
 
-  let tripleMultiplier = 15;  // default for non-special → more fun than 5×
-  if (symbol === '🍆') tripleMultiplier = 18;
-  else if (symbol === '💎') tripleMultiplier = 22;
-  else if (symbol === '7️') tripleMultiplier = 75;
+  let tripleMultiplier = 30;  // default for non-special → more fun than 5×
+  if (symbol === '🍆') tripleMultiplier = 40;
+  else if (symbol === '💎') tripleMultiplier = 50;
+  else if (symbol === '7️') tripleMultiplier = 77;
 
   updateCoins(bet * tripleMultiplier);
   result.textContent = `✨ Triple Win! +${formatNumber(bet * tripleMultiplier)} coins`;
