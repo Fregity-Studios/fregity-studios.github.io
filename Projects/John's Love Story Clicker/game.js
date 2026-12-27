@@ -5,11 +5,11 @@ const WEDDING = 1000000;
 // name, love per second (0 = tap upgrade), starting price
 const ITEMS = [
   ['👍 Buff Forearm (+1 per tap)', 0, 15],
-  ['🥀 Dead Flowers', 2, 30],
-  ['🎂 Tom Pearl Cake', 8, 300],
-  ['🎧 DJ Peter', 50, 2500],
-  ['🤵 Rented Tuxedo', 250, 18000],
-  ['🏰 Bouncy Castle Chapel', 1000, 120000]
+  ['🥀 Dead Flowers', 5, 30],
+  ['🎂 Tom Pearl Cake', 40, 300],
+  ['🎧 DJ Peter', 150, 2500],
+  ['🤵 Monster and Chocolate Milk', 500, 18000],
+  ['🏰 Bouncy Castle Chapel', 3000, 120000]
 ];
 
 const fresh = () => ({love:0, earned:0, lv:ITEMS.map(()=>0), rebirths:0, secret:false, done:false});
