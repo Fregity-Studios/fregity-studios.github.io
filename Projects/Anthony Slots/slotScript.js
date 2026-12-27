@@ -1,4 +1,4 @@
-const symbols = ['💨', '💩', '👨‍❤️‍💋‍👨', '🍆', '🚿', '💎', '🐄', '7️'];
+const symbols = ['💨', '💩', '👨‍❤️‍💋‍👨', '🍆', '💎', '🐄', '7️'];
 const slots = [document.getElementById('slot1'), document.getElementById('slot2'), document.getElementById('slot3')];
 const result = document.getElementById('result');
 const coinsDisplay = document.getElementById('coins');
